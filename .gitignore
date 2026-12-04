@@ -5,10 +5,11 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 
-# Dependencies & build output
+# Dependencies, test coverage & build output
 node_modules/
 dist/
 dist-ssr/
+coverage/
 
 # Local environment secrets (keep .env.example committed)
 .env

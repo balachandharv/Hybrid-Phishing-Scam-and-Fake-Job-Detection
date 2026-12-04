@@ -1,3 +1,5 @@
+@import './variables.css';
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -5,9 +7,42 @@
 @layer base {
   html,
   body {
-    background-color: #0B1120;
-    color: #F8FAFC;
-    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--fs-bg);
+    color: var(--fs-text);
+    font-family: var(--fs-font-sans);
     min-height: 100%;
+  }
+
+  *:focus-visible {
+    outline: var(--fs-focus-ring);
+    outline-offset: var(--fs-focus-offset);
+  }
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0.75rem;
+  z-index: 50;
+  padding: 0.5rem 1rem;
+  border-radius: var(--fs-radius-sm);
+  background-color: var(--fs-accent);
+  color: #0b1120;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.skip-link:focus {
+  left: 0.75rem;
+}
+
+@media print {
+  body {
+    background: #ffffff;
+    color: #0f172a;
+  }
+
+  .no-print {
+    display: none !important;
   }
 }

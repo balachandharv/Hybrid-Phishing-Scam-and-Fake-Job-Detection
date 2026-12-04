@@ -1,0 +1,66 @@
+{
+  "note": "Real evaluation metrics should be pasted here once model training completes. Null values display as 'Results pending'.",
+  "lastEvaluatedAt": null,
+  "modelVersion": null,
+  "datasets": [
+    {
+      "name": "Phishing URL Benchmark (Pending)",
+      "channel": "url",
+      "size": null,
+      "positiveRatio": null,
+      "split": null
+    },
+    {
+      "name": "Online Scam Message Corpus (Pending)",
+      "channel": "message",
+      "size": null,
+      "positiveRatio": null,
+      "split": null
+    },
+    {
+      "name": "Fake Job & Internship Dataset (Pending)",
+      "channel": "job",
+      "size": null,
+      "positiveRatio": null,
+      "split": null
+    }
+  ],
+  "models": [
+    {
+      "name": "Baseline (TF-IDF + Logistic Regression)",
+      "channel": "all",
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "prAuc": null,
+      "rocAuc": null,
+      "latencyMs": null
+    },
+    {
+      "name": "Transformer / Text Classifier",
+      "channel": "text",
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "prAuc": null,
+      "rocAuc": null,
+      "latencyMs": null
+    },
+    {
+      "name": "Hybrid Fusion Layer (ML + Rules)",
+      "channel": "hybrid",
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "prAuc": null,
+      "rocAuc": null,
+      "latencyMs": null
+    }
+  ],
+  "confusionMatrix": null,
+  "limitations": [
+    "Automated evaluations are pending final training and validation splits.",
+    "Accuracy alone can be misleading on imbalanced fraud datasets; Precision, Recall, F1, and PR-AUC are prioritized.",
+    "Unfamiliar startups or sparse postings require manual verification rather than automated rejection."
+  ]
+}

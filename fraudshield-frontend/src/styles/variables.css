@@ -1,0 +1,86 @@
+/* FraudShield Design Tokens — Dark default, light overrides reuse exact token names (P2) */
+
+:root {
+  color-scheme: dark;
+
+  /* Core Surfaces */
+  --fs-bg: #0b1120;
+  --fs-surface: #111b2e;
+  --fs-card: #162238;
+  --fs-card-hover: #1b2942;
+
+  /* Brand & Accents */
+  --fs-accent: #22d3ee;
+  --fs-accent-hover: #06b6d4;
+  --fs-accent-secondary: #3b82f6;
+
+  /* Typography */
+  --fs-text: #f8fafc;
+  --fs-text-muted: #94a3b8;
+
+  /* Semantic Status */
+  --fs-success: #22c55e;
+  --fs-warning: #f59e0b;
+  --fs-danger: #ef4444;
+  --fs-info: #3b82f6;
+
+  /* Borders & Elevation */
+  --fs-border: #263449;
+  --fs-shadow-sm: 0 1px 2px 0 rgba(2, 6, 23, 0.45);
+  --fs-shadow-md: 0 8px 24px -4px rgba(2, 6, 23, 0.55);
+
+  /* Radii (6, 10, 14px) */
+  --fs-radius-sm: 6px;
+  --fs-radius-md: 10px;
+  --fs-radius-lg: 14px;
+
+  /* Typography Families */
+  --fs-font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --fs-font-mono:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+
+  /* Focus Ring */
+  --fs-focus-ring: 2px solid #22d3ee;
+  --fs-focus-offset: 2px;
+
+  /* Motion (150–200ms) */
+  --fs-duration-fast: 150ms;
+  --fs-duration-base: 200ms;
+}
+
+/* Light theme token reuse (activated in Phase 13) */
+[data-theme='light'] {
+  color-scheme: light;
+  --fs-bg: #f8fafc;
+  --fs-surface: #ffffff;
+  --fs-card: #f1f5f9;
+  --fs-card-hover: #e2e8f0;
+  --fs-accent: #0891b2;
+  --fs-accent-hover: #0e7490;
+  --fs-accent-secondary: #2563eb;
+  --fs-text: #0f172a;
+  --fs-text-muted: #475569;
+  --fs-success: #16a34a;
+  --fs-warning: #d97706;
+  --fs-danger: #dc2626;
+  --fs-info: #2563eb;
+  --fs-border: #cbd5e1;
+  --fs-shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.08);
+  --fs-shadow-md: 0 8px 24px -4px rgba(15, 23, 42, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --fs-duration-fast: 0ms;
+    --fs-duration-base: 0ms;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
